@@ -1,0 +1,5 @@
+{
+  "note": "DEMO DATA ONLY - not a real company's service area",
+  "inside": {"2000": ["sydney"], "2113": ["macquarie park", "north ryde"], "2150": ["parramatta"]},
+  "outside": {"2300": ["newcastle"], "2500": ["wollongong"]}
+}
